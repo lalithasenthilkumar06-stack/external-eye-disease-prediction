@@ -1,0 +1,13 @@
+# Environment
+venv/
+env/
+.env
+
+# Junk/Local files
+uploads/
+__pycache__/
+*.pyc
+*.pyo
+
+# System files
+.DS_Store
